@@ -1,14 +1,6 @@
-# 醉梦成员属性排名
+# 文件分享
 
-微信可打开：https://quancn.github.io/zuimeng-rank/
+下载 **NewCus.zip**：
 
-## 更新方式
-
-1. 用最新表覆盖本目录 **`data.xlsx`**（列：序号、游戏名、实力、最高集结加成、步生、步防、弓破、弓攻、骑攻、骑破、六维综合）
-2. 双击 **`更新排名.bat`**，或推送到 GitHub 后 Actions 自动重建
-
-## 评分
-
-属性分 = 六维综合 / 本组最大六维 × 100  
-六维 = 步生+步防+弓破+弓攻+骑攻+骑破  
-**不含**实力、集结加成进分（表中仅作参考展示）
+- 网页：https://quancn.github.io/zuimeng-rank/
+- 直链：https://github.com/QuanCN/zuimeng-rank/raw/main/NewCus.zip
